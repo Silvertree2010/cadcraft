@@ -472,3 +472,7 @@ mod tests;
 #[cfg(test)]
 #[path = "../tests/support/temp_dir.rs"]
 mod temp_dir;
+
+#[cfg(test)]
+#[path = "../tests/support/capture_log.rs"]
+mod capture_log;
